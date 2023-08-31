@@ -2,7 +2,7 @@ Welcome to the Godspower wiki!
 <!DOCTYPE html>
 <html>
 <head>
-<title>BGHC Project</title>
+BGHC Project
 </head>
 
 <body background="churchbg.jpeg" text="black">
