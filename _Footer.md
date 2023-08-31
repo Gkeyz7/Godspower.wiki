@@ -1,4 +1,4 @@
-
+****
 ***
 Join us every Wednesday 6:30pm for a great time receiving the undiluted from God. <br>
 Every Friday 6:30pm for Peniel hour where we meet God face to face. <br>
