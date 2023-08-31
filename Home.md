@@ -1,4 +1,4 @@
-Welcome to the Godspower wiki!
+Welcome to Alexander's wiki!
 <!DOCTYPE html>
 <html>
 <head>
