@@ -9,7 +9,6 @@ BGHC Project
 
 <h1>Welcome to Believers Great Harvest to Chapel</h1>
 
-<p><font color="white"><b>Click here to learn about us<p>
 
 
 ### Believers Great Harvest Chapel is a place where we prioritize in:
