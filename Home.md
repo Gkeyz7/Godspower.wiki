@@ -13,7 +13,7 @@ BGHC Project
 
 
 
-<p><h2>Our Believes:</h2>
+
 <p><ul>
   <li>The Word</li>
   <li>Teaching</li>
