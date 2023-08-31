@@ -28,9 +28,6 @@ BGHC Project
 
 
 
-<img src="snip cropped.png" width="130" height="101">
-<a href="file:///C:/Users/alexa/Desktop/vid.mp4">
-<p><b>Click here to watch video</b></a><p>
 
 </body>
 </html>
