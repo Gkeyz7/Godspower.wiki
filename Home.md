@@ -12,7 +12,7 @@ BGHC Project
 <p><font color="white"><b>Click here to learn about us<p>
 
 
-## Believers Great Harvest Chapel is a place where we prioritize in:
+### Believers Great Harvest Chapel is a place where we prioritize in:
 
 <p><ul>
   <li>The Word</li>
@@ -22,7 +22,7 @@ BGHC Project
   <li>Praise</li>
   <li>Sacrifice</li>
   <li>Evangelism</li>
-Soul winning
+  <li>Soul winning</li>
 </ul><p>
 
 <p><button><b><a href="https://www.facebook.com/www.believersgreatharvest.org">click here to like our facebook page</a></b></button><p>
