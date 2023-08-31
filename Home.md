@@ -11,7 +11,7 @@ BGHC Project
 
 
 
-### Believers Great Harvest Chapel is a place where we prioritize in:
+### Believers Great Harvest Chapel is a place where we prioritize:
 
 <p><ul>
   <li>The Word</li>
