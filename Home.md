@@ -1,4 +1,4 @@
- Welcome to Alexander's wiki!
+Welcome to Alexander's wiki!
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,7 +7,7 @@ BGHC Project
 
 <body background="churchbg.jpeg" text="black">
 
-<h1>Welcome to Believers Great Harvest to Chapel</h1>
+<h1><font color="yellow">Welcome to Believers Great Harvest to Chapel</h1>
 
 
 
