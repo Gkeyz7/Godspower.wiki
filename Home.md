@@ -1,4 +1,4 @@
-> Welcome to Alexander's wiki!
+ Welcome to Alexander's wiki!
 <!DOCTYPE html>
 <html>
 <head>
